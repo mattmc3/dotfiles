@@ -23,6 +23,7 @@ plugins=(
   repos
   ble
   atuin
+  autoload
   azure
   colors
   completions

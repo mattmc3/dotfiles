@@ -15,3 +15,7 @@ local.*
 *.json.lock
 *.mdb
 lazy-lock.json
+home/.config/helix/runtime/
+home/.config/nvim/queries/boo/
+home/.config/nvim/plugin/boo.lua
+home/.config/helix/languages.toml

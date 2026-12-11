@@ -1,5 +1,7 @@
 {
   "trustedtaps": [
+    "auth0/auth0-cli",
+    "azure/functions",
     "d12frosted/emacs-plus",
     "mattmc3/brews",
     "microsoft/mssql-release"
