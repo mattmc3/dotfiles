@@ -1,0 +1,56 @@
+/* Nova tabs (horizontal + vertical): no outline, less rounding */
+.tabbrowser-tab {
+  --tab-selected-outline-color: transparent !important;
+  --tab-border-radius: 4px !important;
+}
+.tab-background,
+.tab-background:is([selected], [multiselected]) {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 4px !important;
+  position: relative !important;
+}
+
+/* Container indicator, shared */
+.tab-context-line {
+  position: absolute !important;
+  margin: 0 !important;
+  background-color: var(--identity-tab-color) !important;
+}
+
+/* Horizontal tabs: flat line across the top of the tab */
+#tabbrowser-tabs:not([orient="vertical"]) .tab-context-line {
+  inset-block-start: 0 !important;
+  inset-block-end: auto !important;
+  inset-inline: 0 !important;
+  width: auto !important;
+  height: 2px !important;
+  border-radius: 4px 4px 0 0 !important;
+}
+
+/* Vertical tabs: bar on the right edge */
+#tabbrowser-tabs[orient="vertical"] .tab-context-line {
+  inset-block: 4px !important;
+  inset-inline-start: auto !important;
+  inset-inline-end: 0 !important;
+  width: 3px !important;
+  height: auto !important;
+  border-radius: 2px !important;
+}
+
+/* Menus: macOS draws native popups with its own corner radius (12px on
+   Tahoe), so drop the native look and draw the popup in CSS instead. */
+menupopup {
+  appearance: none !important;
+  background-color: transparent !important;
+  --panel-background-color: Menu !important;
+  --panel-border-color: light-dark(rgb(0 0 0 / 0.15), rgb(255 255 255 / 0.15)) !important;
+  --panel-border-radius: 6px !important;
+  --menuitem-border-radius: 4px !important;
+}
+
+/* Bookmarks toolbar folders and links */
+#PersonalToolbar {
+  --toolbarbutton-border-radius: 4px !important;
+}
